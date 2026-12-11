@@ -1,0 +1,15 @@
+# Lua build artifacts
+*.dll
+*.so
+*.dylib
+
+# Editor / OS junk
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Build output
+build/
+dist/
